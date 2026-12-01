@@ -1,0 +1,7 @@
+.git
+__pycache__
+*.pyc
+.env
+.env.*
+*.db
+hex_bridge/test_*.py
